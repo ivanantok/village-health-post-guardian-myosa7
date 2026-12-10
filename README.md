@@ -1,8 +1,8 @@
 # Village Health Post Guardian
 
-**MYOSA 7.0 (IEEE APSCON 2027) project – a low-cost monitor for vaccine and medicine storage at rural health posts.**
+**MYOSA 7.0 project – a low-cost monitor for vaccine and medicine storage at rural health posts.**
 
-> Status: 🚧 In development. This README will be updated as features are built and tested.
+> Status: In development. This README will be updated as features are built and tested.
 
 ---
 
@@ -61,7 +61,7 @@ Department of Electronics and Communication Engineering, Cochin University of Sc
 
 ## Acknowledgements
 
-Built for **MYOSA 7.0**, part of IEEE APSCON 2027, with thanks to Team MYOSA Sensors and the IEEE Sensors Council.
+Built for **MYOSA 7.0**, with thanks to Team MYOSA Sensors and the IEEE Sensors Council.
 
 ## License
 
