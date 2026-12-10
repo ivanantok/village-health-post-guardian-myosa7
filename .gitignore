@@ -1,0 +1,16 @@
+# PlatformIO / Arduino build output
+.pio/
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets (Wi-Fi passwords, bot tokens) - never commit these
+secrets.h
+credentials.h
